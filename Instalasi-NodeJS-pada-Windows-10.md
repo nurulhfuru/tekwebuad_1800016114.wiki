@@ -14,4 +14,4 @@
 4) Kemudian buka command prompt dengan cara tekan windows+r, kemudian ketikkan cmd
 5) Setelah itu masukkan perintah node -v dan npm -v untuk memastikan bahwa NodeJS dan npm telah terpasang, maka hasilnya seperti berikut
 
-![ssss](https://user-images.githubusercontent.com/62320918/76929891-d3fda080-6917-11ea-8d5b-2494b42b273d.jpg)
+    ![ssss](https://user-images.githubusercontent.com/62320918/76929891-d3fda080-6917-11ea-8d5b-2494b42b273d.jpg)
