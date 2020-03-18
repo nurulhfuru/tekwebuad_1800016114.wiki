@@ -9,6 +9,7 @@
 
 ## **Langkah-langkah Untuk Melakukan Instalasi NodeJS pada Windows 10**
 1) Buka halaman download https://nodejs.org/en/download/ dan klik tautan unduhan untuk Windows Installer
-2. Jalankan installer dan ikuti panduannya seperti menginstal aplikasi lainnya pada Windows
-3) Jika telah berhasil menginstall NodeJS maka tampilannya seperti berikut 
-![ss nodeJS](https://user-images.githubusercontent.com/62320918/76927769-74e95d00-6912-11ea-905c-dc290f211cae.jpg)
+2) Sesuaikan dengan sistem operasi dan besarnya bit yang digunakan
+3) Jalankan installer dan ikuti panduannya seperti menginstal aplikasi lainnya pada Windows
+4) Kemudian buka command prompt dengan cara tekan windows+r, kemudian ketikkan cmd
+5) Setelah itu masukkan perintah node -v dan npm -v untuk memastikan bahwa NodeJS dan npm telah terpasang
