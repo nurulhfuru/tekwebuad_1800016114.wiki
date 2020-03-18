@@ -1,5 +1,5 @@
 **Teknologi NodeJS**
-  #NodeJS adalah software yang didesain untuk mengembangkan aplikasi berbasis web dan ditulis dalam bahasa pemrograman JavaScript. Node.js punya NPM atau Node Package Manager, yaitu managemen paket librari untuk NodeJS. NPM memudahkan pengembang untuk membagikan librari dan aplikasi node, sehingga orang lain dapat dengan mudah memasang dan mencopot librari pada programnya. Node.js memiliki pustaka server HTTP sendiri sehingga memungkinkan untuk menjalankan server web tanpa menggunakan program server web seperti Apache atau Nginx.
+  # NodeJS adalah software yang didesain untuk mengembangkan aplikasi berbasis web dan ditulis dalam bahasa pemrograman JavaScript. Node.js punya NPM atau Node Package Manager, yaitu managemen paket librari untuk NodeJS. NPM memudahkan pengembang untuk membagikan librari dan aplikasi node, sehingga orang lain dapat dengan mudah memasang dan mencopot librari pada programnya. Node.js memiliki pustaka server HTTP sendiri sehingga memungkinkan untuk menjalankan server web tanpa menggunakan program server web seperti Apache atau Nginx.
 
 **Ekosistem Sistem Operasi pada Windows 10**
 - Memiliki RAM 2
