@@ -10,4 +10,8 @@
      angular maka kita hanya perlu mengecek versinya dengan memasukkan perintah ng --version. Maka akan muncul seperti 
      berikut.
     
-    
+    ![2](https://user-images.githubusercontent.com/62320918/77817181-8f35ee80-70fb-11ea-9a5c-dc8bc8e62150.PNG)
+
+3. Setelah itu membuat folder baru dengan nama Tekweblanjut1800016114.
+   
+   
