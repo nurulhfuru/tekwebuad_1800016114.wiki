@@ -23,6 +23,7 @@
 
 5. Setelah itu buka google dengan memasukkan http://localhost4200/.
 
+   ![yey](https://user-images.githubusercontent.com/62320918/77838917-8fd59000-71a2-11ea-825f-88d1184703d2.PNG)
 
 
    
