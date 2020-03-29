@@ -21,7 +21,9 @@
 
    ![6](https://user-images.githubusercontent.com/62320918/77817466-8cd49400-70fd-11ea-992f-2f94ae91dc64.PNG)
 
-5. Setelah itu buka google dengan me
+5. Setelah itu buka google dengan memasukkan http://localhost4200/.
+
+
 
    
    
