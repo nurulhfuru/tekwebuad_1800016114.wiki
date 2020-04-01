@@ -1,6 +1,9 @@
 Berikut merupakan langkah-langkah membuat navigasi pada angular :
 1. Masuk ke project yang sebelumnya kemudian buka gitbash, masukkan perintah ****ng g component pages/praktikum1**** untuk 
    menambahkan component yang diinginkan. Lakukan hal yang sama untuk menambahkan component praktikum 2 dan 3
+
+   ![1](https://user-images.githubusercontent.com/62320918/78173179-82115a80-7481-11ea-9b52-29e1c09accc4.PNG)
+
 2. Buka folder Praktikum1, 2, dan 3 pada text editor (dapat menggunakan Visual Studio Code/notepad++)
 3. Buka file ****app.module.ts**** lalu copy ****import praktikum 1, 2, dan 3**** setelah itu paste di file ****app- 
    routing.module.ts****. Tambahkan ****path**** dan ****component**** untuk praktikum 1, 2, dan 3
