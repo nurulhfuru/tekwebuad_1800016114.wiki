@@ -10,6 +10,9 @@ Berikut merupakan langkah-langkah membuat navigasi pada angular :
 
 3. Buka file ****app.module.ts**** lalu copy ****import praktikum 1, 2, dan 3**** setelah itu paste di file ****app- 
    routing.module.ts****. Tambahkan ****path**** dan ****component**** untuk praktikum 1, 2, dan 3
+
+   ![3](https://user-images.githubusercontent.com/62320918/78173185-8473b480-7481-11ea-90f0-38e3e6c8a5a3.PNG)
+
 4. Kemudian buka file html yang sebelumnya telah kita buat dan ubah seperti gambar dibawah
 5. Setelah itu buka ****windows+r**** untuk membuka cmd lalu masukkan perintah ****cd newtekweb1800016114**** untuk masuk ke 
    project tersebut dan masukkan perintah ****ng serve****
