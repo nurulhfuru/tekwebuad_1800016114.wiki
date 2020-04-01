@@ -1,0 +1,10 @@
+Berikut merupakan langkah-langkah membuat navigasi pada angular :
+1. Masuk ke project yang sebelumnya kemudian buka gitbash, masukkan perintah ****ng g component pages/praktikum1**** untuk 
+   menambahkan component yang diinginkan. Lakukan hal yang sama untuk menambahkan component praktikum 2 dan 3
+2. Buka folder Praktikum1, 2, dan 3 pada text editor (dapat menggunakan Visual Studio Code/notepad++)
+3. Buka file ****app.module.ts**** lalu copy ****import praktikum 1, 2, dan 3**** setelah itu paste di file ****app- 
+   routing.module.ts****. Tambahkan ****path**** dan ****component**** untuk praktikum 1, 2, dan 3
+4. Kemudian buka file html yang sebelumnya telah kita buat dan ubah seperti gambar dibawah
+5. Setelah itu buka ****windows+r**** untuk membuka cmd lalu masukkan perintah ****cd newtekweb1800016114**** untuk masuk ke 
+   project tersebut dan masukkan perintah ****ng serve****
+6. Langkah terakhir buka http://localhost:4200/ untuk melihat project yang telah dibuat.
