@@ -5,6 +5,9 @@ Berikut merupakan langkah-langkah membuat navigasi pada angular :
    ![1](https://user-images.githubusercontent.com/62320918/78173179-82115a80-7481-11ea-9b52-29e1c09accc4.PNG)
 
 2. Buka folder Praktikum1, 2, dan 3 pada text editor (dapat menggunakan Visual Studio Code/notepad++)
+   
+   ![2](https://user-images.githubusercontent.com/62320918/78173182-83db1e00-7481-11ea-9468-96f323cd2a98.PNG)
+
 3. Buka file ****app.module.ts**** lalu copy ****import praktikum 1, 2, dan 3**** setelah itu paste di file ****app- 
    routing.module.ts****. Tambahkan ****path**** dan ****component**** untuk praktikum 1, 2, dan 3
 4. Kemudian buka file html yang sebelumnya telah kita buat dan ubah seperti gambar dibawah
