@@ -13,6 +13,8 @@ Berikut merupakan langkah-langkah membuat navigasi pada angular :
 
    ![3](https://user-images.githubusercontent.com/62320918/78173185-8473b480-7481-11ea-90f0-38e3e6c8a5a3.PNG)
 
+   ![9](https://user-images.githubusercontent.com/62320918/78174325-44153600-7483-11ea-9b02-e606d3fb8dac.PNG)
+
 4. Kemudian buka file html yang sebelumnya telah kita buat dan ubah seperti gambar dibawah
 
    ![4](https://user-images.githubusercontent.com/62320918/78173190-85a4e180-7481-11ea-9ce8-30322baa7bf5.PNG)
@@ -24,4 +26,4 @@ Berikut merupakan langkah-langkah membuat navigasi pada angular :
 
 6. Langkah terakhir buka http://localhost:4200/ untuk melihat project yang telah dibuat.
 
-   
+   ![8](https://user-images.githubusercontent.com/62320918/78173201-876ea500-7481-11ea-9392-87c1faf762f5.PNG)
