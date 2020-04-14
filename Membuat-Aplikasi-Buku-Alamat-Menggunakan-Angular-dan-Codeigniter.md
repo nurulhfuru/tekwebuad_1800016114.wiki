@@ -47,14 +47,61 @@ Langkah-langkah dalam membuat aplikasi buku alamat menggunakan angular dan codei
 
 4. Membuat Card Daftar Alamat
    - Memasukkan komponen Card, List, dan Icon kedalam file app.module.ts
+
+     ![11 tambahan card list icon](https://user-images.githubusercontent.com/62320918/79227176-79198380-7e9a-11ea-8228-48a85ba8a716.PNG)
+
    - Membuat desain card pada file app.component.html. Gambar pada matListAvatar mengarah pada folder src/assets dengan kode program seperti yang saya blok pada gambar dibawah
+
+     ![12 avatar](https://user-images.githubusercontent.com/62320918/79227187-7c147400-7e9a-11ea-9635-9bd64dc6b84e.PNG)
+
    - Menambahkan CSS pada file app.component.css
+
+     ![13 container csss](https://user-images.githubusercontent.com/62320918/79227190-7dde3780-7e9a-11ea-90b9-6023b633fe84.PNG)
+
    - Buka file app.module.ts dan masukkan kode program seperti berikut
+
+     ![14 tambhan mat module menu](https://user-images.githubusercontent.com/62320918/79227193-7e76ce00-7e9a-11ea-8457-f98a6f0bb381.PNG)
+
    - Pada file app.component.html tambahkan kode seperti yang saya blok pada digambar dibawah
+
+     ![15 appCompHtml tambahan detail edit delete](https://user-images.githubusercontent.com/62320918/79227197-7f0f6480-7e9a-11ea-9434-122947cf643d.PNG)
+
 5. Dialog Penambahan Alamat
    - Tambahkan modul MatDialog, MatFormField, dan MatInput pada file app.module.ts
+
+     ![16 pada appmodults tambahan dialog field input](https://user-images.githubusercontent.com/62320918/79227200-7fa7fb00-7e9a-11ea-9458-a42be74ffb14.PNG)
+
    - Buka cmd (pastikan sudah berada dalam project buku-alamat) dan masukkan perintah ng generate component tambah alamat untuk membuat beberapa file secara otomatis seperti berikut
+
+     ![17 ng generate](https://user-images.githubusercontent.com/62320918/79227204-80d92800-7e9a-11ea-9a7b-22d08bd8283e.PNG)
+
    - Tambahkan kode baru pada file app.module.ts
+
+     ![18 entry comp pd modul ts](https://user-images.githubusercontent.com/62320918/79227205-80d92800-7e9a-11ea-9443-7a1871efe6cb.PNG)
+
    - Pada file tambah-alamat/tambah-alamat.component.html masukkan kode seperti berikut
+
+     ![19 kode html 1](https://user-images.githubusercontent.com/62320918/79227206-820a5500-7e9a-11ea-9777-e00bed6eb2fc.PNG)
+
    - Tambahkan kode berikut pada file app.component.ts
+
+     ![20 menambahkan kode pd app comp ts](https://user-images.githubusercontent.com/62320918/79227209-820a5500-7e9a-11ea-90e9-6093d06fb022.PNG)
+
    - Menambahkan perintah (click)="tambahAlamat()" pada file app.component.html
+
+     ![21 tambahan click pd comp html](https://user-images.githubusercontent.com/62320918/79227210-833b8200-7e9a-11ea-9d51-dd74d7eda214.PNG)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
