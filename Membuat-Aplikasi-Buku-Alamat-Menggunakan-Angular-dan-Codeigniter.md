@@ -1,8 +1,10 @@
 Langkah-langkah dalam membuat aplikasi buku alamat menggunakan angular dan codeigniter adalah sebagai berikut :
 1. Memulai Angular
-   - Buka cmd dengan menekan win+r. Pastikan Anda telah menginstal angular. Kemudian masukkan perintah ng new buku-alamat 
-     untuk membuat project baru. Perintah tersebut akan menghasilkan output "Would you like to add Angular routing?" maka 
-     pilih y. Dan untuk "Which stylesheet format would you like to use?" pilih CSS
+   - Buka cmd dengan menekan ****win+r****. Pastikan Anda telah menginstal angular. Kemudian masukkan perintah ****ng new 
+     buku-alamat****
+     untuk membuat project baru. Perintah tersebut akan menghasilkan output ****"Would you like to add Angular 
+     routing?"**** maka pilih ****y****. Dan untuk ****"Which stylesheet format would you like to use?"**** pilih 
+     ****CSS****
 
      ![1 ng new buku alamat](https://user-images.githubusercontent.com/62320918/79226732-d3661480-7e99-11ea-9504-29766f5b3fd2.PNG)
 
