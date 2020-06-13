@@ -1,4 +1,4 @@
-# ****Langkah-Langkah Membuat Input Form dengan Metode Post****# 
+## ****Langkah-Langkah Membuat Input Form dengan Metode Post****
 
 Method POST adalah metode yang akan mengirimkan data atau nilai langsung ke action untuk ditampung, tanpa menampilkan pada URL.
 A. Latihan 1
