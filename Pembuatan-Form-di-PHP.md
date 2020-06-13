@@ -41,7 +41,7 @@ Method POST adalah metode yang akan mengirimkan data atau nilai langsung ke acti
 
       ![7 wiki](https://user-images.githubusercontent.com/62320918/84570675-eb8adf00-adc9-11ea-8684-19bf9cbd0bf2.jpg)
 
-   8. Output pada aplikasi web di XAMPP seperti berikut.
+   8. Setelah klik Kirim maka output pada aplikasi web di XAMPP seperti berikut.
 
       ![8 wiki](https://user-images.githubusercontent.com/62320918/84570677-ec237580-adc9-11ea-8fd7-6cb8a5242f23.jpg)
 
@@ -50,7 +50,7 @@ Method POST adalah metode yang akan mengirimkan data atau nilai langsung ke acti
    1. Buatlah form input dalam file HTML dengan kode program seperti berikut. Kemudian simpan file dengan nama 
       formmhs.html pada folder baru latihan2. 
    2. Kemudian buatlah file PHP dengan nama mhs.php untuk menangani input tadi sehingga menghasilkan output seperti 
-      gabar dibawah.
+      gambar berikut.
    3. Jika sudah buka alamat http://localhost/tekweblanjut/latihan2/formmhs.html. Outputnya seperti berikut, kemudian ika 
       di klik kirim maka akan merujuk ke aplikasi web XAMPP.
-   4. Output pada aplikasi web di XAMPP seperti berikut.
+   4. Setelah diklik Kirim maka output pada aplikasi web di XAMPP seperti berikut.
