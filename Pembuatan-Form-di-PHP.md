@@ -33,7 +33,7 @@ Method POST adalah metode yang akan mengirimkan data atau nilai langsung ke acti
    6. Masukkan kode program seperti berikut. Kemudian simpan file PHP dengan nama mhs.php di folder yang sama dengan file 
       HTML yang sebelumnya telah dibuat.  
 
-      ![6 wiki](https://user-images.githubusercontent.com/62320918/84570674-eaf24880-adc9-11ea-91d0-b40dea801d98.jpg)
+      
 
    7. Setelah itu, untuk membuka web masukkan alamat http://localhost/tekweblanjut/latihan1/biodata.html. Maka output 
       formnya seperti berikut, dan jika data telah diinputkan kemudian kita klik kirim maka akan merujuk ke aplikasi web 
