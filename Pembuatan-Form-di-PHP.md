@@ -9,7 +9,7 @@ Method POST adalah metode yang akan mengirimkan data atau nilai langsung ke acti
       ![1 wiki](https://user-images.githubusercontent.com/62320918/84570663-e75ec180-adc9-11ea-8ad3-8cd132b9c148.jpg)
 
    2. Setelah itu pastikan telah menginstal aplikasi XAMPP https://www.apachefriends.org/download.html. Kemudian aktifkan 
-      apache agar nantinya program php dapat berjalan di web XAMPP.  
+      apache agar nantinya program PHP dapat berjalan di web XAMPP.  
    
       ![2 wiki](https://user-images.githubusercontent.com/62320918/84570666-e9288500-adc9-11ea-934b-d79f303588b4.jpg)
 
